@@ -3,9 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>L.G. Harris & Co. (E.A.) Ltd — Wholesale Cleaning & Industrial Supplies</title>
-<meta name="description" content="Wholesale distributor of cleaning and industrial supplies in Kenya. Brushes, brooms, mops, ropes, and hose pipes.">
+<title>L.G. Harris & Co. (E.A.) Ltd — Wholesale Cleaning & Industrial Supplies, Nairobi</title>
+<meta name="description" content="Wholesale cleaning and industrial supplies — brushes, brooms, mops, ropes and hose pipes — manufactured and distributed from Ruaraka, Nairobi.">
 <link rel="stylesheet" href="styles.css">
+<style>
+  /* Ensure reveal content is always visible */
+  .reveal{ opacity:1 !important; transform:none !important; }
+</style>
 </head>
 <body>
 
@@ -15,8 +19,8 @@
       <span class="logo-main">L.G. Harris &amp; Co. (E.A.) Ltd</span>
       <span class="logo-sub">Nairobi, Kenya · Wholesale Supplier</span>
     </a>
-           <nav class="primary-links">
-      <a href="index.html">Home</a>
+    <nav class="primary-links">
+      <a href="index.html" aria-current="page">Home</a>
       <a href="about-us.html">About Us</a>
       <div class="has-mega-menu">
         <a href="products.html">Products</a>
@@ -42,7 +46,7 @@
             <a href="products.html?category=Wooden Sticks">Wooden Sticks</a>
           </div>
           <div class="mega-menu-col">
-            <h5>Mops & More</h5>
+            <h5>Mops &amp; More</h5>
             <a href="products.html?category=Mops">Mops</a>
             <a href="products.html?category=Squeegee">Squeegee</a>
             <a href="products.html?category=Dustpan And Brush">Dustpan And Brush</a>
@@ -56,9 +60,8 @@
       </div>
       <a href="contact-us.html">Contact Us</a>
     </nav>
-
     <div class="nav-actions">
-      <a href="contact-us.html" class="nav-cart" title="View Inquiry List">
+      <a href="cart.html" class="nav-cart" title="View Inquiry List">
         <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
         <span id="navCartCount">0</span>
       </a>
@@ -76,18 +79,21 @@
   </div>
 </header>
 
-<section class="hero hero-dark">
-  <img src="images/home.png" alt="L.G. Harris Warehouse Background" class="hero-bg-img">
-  <div class="hero-overlay"></div>
+<section class="hero">
   <div class="wrap">
     <div class="hero-grid">
       <div>
         <span class="eyebrow">Wholesale Supplier · Nairobi, Kenya</span>
-        <h1 class="display">Products you Trust, <br><span class="accent">cleanliness you Deserve.</span></h1>
+        <h1 class="display">Products You Trust,<br>Cleanliness <span class="accent">You Deserve.</span></h1>
+        <p class="lede">Wholesale cleaning &amp; industrial supplies manufactured and distributed from Ruaraka, Nairobi — brushes, brooms, mops, ropes and hose pipes, stocked by the carton for shops, institutions and distributors across Kenya.</p>
         <div class="btn-row">
-          <a href="product.html" class="btn btn-primary">View Products</a>
-          <a href="catalogue.pdf" target="_blank" class="btn btn-primary">View Catalogue</a>
+          <a href="products.html" class="btn btn-primary">View Products →</a>
+          <a href="catalogue.pdf" target="_blank" class="btn btn-outline">View Catalogue →</a>
         </div>
+      </div>
+      <div class="hero-side">
+        <span class="label">Pack Sizes</span>
+        <div class="codes">1×12&nbsp;&nbsp;1×24&nbsp;&nbsp;1×48&nbsp;&nbsp;1×120</div>
       </div>
     </div>
   </div>
@@ -96,19 +102,19 @@
 <section class="stats">
   <div class="wrap">
     <div class="stats-grid">
-      <div class="stat reveal">
+      <div class="stat">
         <div class="num" data-target="16" data-suffix="+">0</div>
         <div class="lbl">Product Categories</div>
       </div>
-      <div class="stat reveal">
+      <div class="stat">
         <div class="num" data-target="180" data-suffix="+">0</div>
         <div class="lbl">SKUs In Catalogue</div>
       </div>
-      <div class="stat reveal">
+      <div class="stat">
         <div class="num" data-target="100" data-suffix="%">0</div>
         <div class="lbl">Wholesale Pricing</div>
       </div>
-      <div class="stat reveal">
+      <div class="stat">
         <div class="num">NBO</div>
         <div class="lbl">Manufactured in Nairobi</div>
       </div>
@@ -116,84 +122,114 @@
   </div>
 </section>
 
+<div class="stripe-bar thin"></div>
+
 <section class="section">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">What We Do</span>
-      <h2>Full range. Fair pricing.</h2>
-      <p>We supply hardware shops, supermarkets, institutions and distributors across Kenya with everything they need to keep spaces clean and operations running smoothly.</p>
+      <span class="eyebrow">The Catalogue</span>
+      <h2>Everything that keeps a floor, a yard, or a farm clean.</h2>
+      <p>A sample of what ships from our Ruaraka warehouse — full specs and pack sizes on the Products page.</p>
     </div>
     <div class="cat-grid reveal">
-      <div class="cat-card">
-        <span class="idx">01</span>
-        <h3>Brushes & Brooms</h3>
-        <p>Scrubbing, deck, lavatory, and industrial brooms — available in soft, medium, and stiff variants with stick refills.</p>
-        <div class="pack">PACKED IN DOZENS & CARTONS</div>
+      <a href="products.html?category=Scrubbing Brushes" class="cat-card" style="text-decoration:none;">
+        <span class="idx">A2–A21</span>
+        <h3>Scrubbing Brushes</h3>
+        <p>Square, large, iron, mini, cloth-soft, handle and deluxe scrubbing brushes.</p>
+        <div class="pack">1×12 – 1×60</div>
+      </a>
+      <a href="products.html?category=Lavatory Brushes" class="cat-card" style="text-decoration:none;">
+        <span class="idx">B2–B16</span>
+        <h3>Lavatory &amp; Toilet Brushes</h3>
+        <p>Wire twisted, eco bowl &amp; turkhead, hockey and non-slip bowl brushes.</p>
+        <div class="pack">1×12, 1×36</div>
+      </a>
+      <a href="products.html?category=Brooms" class="cat-card" style="text-decoration:none;">
+        <span class="idx">C2–C42P</span>
+        <h3>Brooms — Soft, Stiff &amp; Hard</h3>
+        <p>Plastic &amp; PVC broom refills in soft, medium-stiff and hard grades.</p>
+        <div class="pack">1×24 refill, 1×6 stick</div>
+      </a>
+      <a href="products.html?category=Mops" class="cat-card" style="text-decoration:none;">
+        <span class="idx">L2–L11</span>
+        <h3>Mops</h3>
+        <p>Mophead, jumbo, metal, xtra-large and flat mop refills — with or without stick.</p>
+        <div class="pack">1×20 – 1×50</div>
+      </a>
+      <a href="products.html?category=Squeegee" class="cat-card" style="text-decoration:none;">
+        <span class="idx">K1–K10C</span>
+        <h3>Squeegees</h3>
+        <p>Wooden and plastic squeegee heads, complete units, and 16" combination units.</p>
+        <div class="pack">1×6 – 1×24</div>
+      </a>
+      <a href="products.html?category=Polyethylene Ropes" class="cat-card" style="text-decoration:none;">
+        <span class="idx">200m</span>
+        <h3>Ropes &amp; Baler Twines</h3>
+        <p>Polyethylene ply rope, braided rope, PVC-coated cloth line and baler twine.</p>
+        <div class="pack">Coils · 85–1000m</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section on-dark tight">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our House Brands</span>
+      <h2>Three brands. One warehouse.</h2>
+    </div>
+    <div class="brand-row reveal">
+      <div class="brand-card">
+        <h4>PipeKing</h4>
+        <p>Hose pipes, clear tubing and plumbing hardware — gulley traps, shower roses and force cups.</p>
       </div>
-      <div class="cat-card">
-        <span class="idx">02</span>
-        <h3>Mops & Squeegees</h3>
-        <p>Heavy-duty mopheads, refill sticks, wooden and plastic squeegees designed for commercial and institutional use.</p>
-        <div class="pack">STANDARD SIZES AVAILABLE</div>
+      <div class="brand-card">
+        <h4>al.gi Cleancare</h4>
+        <p>Brushes, brooms, mops and dustpans — the everyday cleaning tools that make up most of the catalogue.</p>
       </div>
-      <div class="cat-card">
-        <span class="idx">03</span>
-        <h3>Ropes & Twines</h3>
-        <p>Polyethylene ply ropes, manila, baler twines (Tough, Economy, Rahisi) and PVC coated cloth lines.</p>
-        <div class="pack">10M HANKS TO 200M COILS</div>
-      </div>
-      <div class="cat-card">
-        <span class="idx">04</span>
-        <h3>Pipes & Tubing</h3>
-        <p>Zebra & clear hose pipes, drip lines, 16mm HDPE pipes, and all associated fittings for agriculture and plumbing.</p>
-        <div class="pack">WHOLESALE QUANTITIES</div>
-      </div>
-      <div class="cat-card">
-        <span class="idx">05</span>
-        <h3>Hardware Goods</h3>
-        <p>Gulley traps, shower roses, wooden force cups, and wooden sticks (plain and PVC threaded).</p>
-        <div class="pack">BULK ORDER DISCOUNTS</div>
-      </div>
-      <div class="cat-card">
-        <span class="idx">06</span>
-        <h3>Custom Orders</h3>
-        <p>Need specific sizes or bulk quantities? We facilitate custom orders on select dustpan and broom lines.</p>
-        <div class="pack">CONTACT FOR MINIMUMS</div>
+      <div class="brand-card">
+        <h4>TOUGHe</h4>
+        <p>Polyethylene rope and baler twine, built for farms and heavy-duty tying and binding jobs.</p>
       </div>
     </div>
   </div>
 </section>
 
-  <section class="brand-strip">
-  <div class="brand-strip-inner">
-    <!-- TOUGHe card WITH sub-names -->
-    <div class="brand-card-box">
-      <img src="images/logo-toughe.png" alt="TOUGHe">
-      <div class="brand-sub-names">
-        <span>Toughe</span>
-        <span class="sep">·</span>
-        <span>Economy</span>
-        <span class="sep">·</span>
-        <span>Rahisi</span>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal" style="text-align:center;">
+      <span class="eyebrow">Frequently Asked Questions</span>
+      <h2>Questions, answered.</h2>
+    </div>
+    <div class="faq-wrap reveal">
+      <div class="faq-item">
+        <button class="faq-q">Do you sell to individuals or only wholesale? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>We supply wholesale only — to hardware shops, supermarkets, institutions and distributors. Orders ship in standard carton quantities (from 1×12 to 1×120 depending on the product).</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Where are you located? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Our warehouse and manufacturing facility is on Babadogo Road, Ruaraka, Nairobi. You can find us on the map on the <a href="contact-us.html">Contact Us</a> page.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I place an order? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Browse the <a href="products.html">Products</a> page, add items to your inquiry list, then proceed to the cart and send your enquiry. You can also call our order desk on <a href="tel:+254722513650">0722 513 650</a>.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I get custom orders? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Yes — custom orders are available on select dustpan and broom lines. Contact our order desk to discuss your requirements.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you deliver outside Nairobi? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Yes, we supply distributors across Kenya. Delivery arrangements can be discussed when you place your order.</p></div>
       </div>
     </div>
-    <!-- Economy card — logo only -->
-    <div class="brand-card-box">
-      <img src="images/logo-economy.png" alt="Economy Brand">
-    </div>
-    <!-- Rahisi card — logo only -->
-    <div class="brand-card-box">
-      <img src="images/logo-rahisi.png" alt="Rahisi Brand">
-    </div>
   </div>
-</section>
-    
 </section>
 
 <section class="cta-banner">
   <div class="wrap">
-    <h2 class="display" style="letter-spacing:0.01em;">Ready to stock your shelves?</h2>
-    <a href="contact-us.html" class="btn btn-primary">Get In Touch</a>
+    <h2 class="display" style="letter-spacing:0.01em;">Ready to stock up?</h2>
+    <a href="contact-us.html" class="btn btn-primary">Talk to Our Order Desk</a>
   </div>
 </section>
 
@@ -223,6 +259,10 @@
       <span>TOUGH · DURABLE · EFFECTIVE</span>
     </div>
   </div>
+  <a href="cart.html" class="floating-inquiry-btn" title="View Inquiry List">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+    <span id="inquiryCount">0</span>
+  </a>
 </footer>
 
 <script src="script.js"></script>
